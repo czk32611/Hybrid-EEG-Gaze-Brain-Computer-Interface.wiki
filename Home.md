@@ -1,7 +1,7 @@
 We proposed a hybrid EEG/Gaze brain-computer interface.
 
 There are two parts of this project:
-1. Inferring the target from the past gaze trajectories. We used a hidden-Markov-model-based algorithm to model the gaze trajectories;  
+# Inferring the target from the past gaze trajectories. We used a hidden-Markov-model-based algorithm to model the gaze trajectories;  
   
 The goal of the user is to use a joystick to control the cursor to the target (number) while avoid hitting the obstacles (letters).  
   
