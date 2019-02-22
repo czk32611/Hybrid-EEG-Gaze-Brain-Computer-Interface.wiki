@@ -11,6 +11,6 @@ The demo of this work can be found in https://youtu.be/xyn6AthUFmc.
   
 Reference: "A Two-Stage Model for Inference of Target Identity during 2D Cursor Control from Natural Gaze Trajectories", [EMBC 2015](https://ieeexplore.ieee.org/document/7318402)
 
-2. Fuse the decision from EEG signal and eye gaze by Bayesian integration.
+## Fuse the decision from EEG signal and eye gaze by Bayesian integration.
 
 
